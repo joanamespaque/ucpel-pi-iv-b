@@ -224,6 +224,7 @@ O histórico segue [Conventional Commits](https://www.conventionalcommits.org/pt
 | --- | --- |
 | v0.1.0 | API com CTs, times e jogadores, documentação publicada |
 | v1.0.0 | Espaços, técnicos, comissão técnica, uniformes, treinos, paginação, cliente web em PHP e integração contínua |
+| v1.0.1 | Integridade entre recursos, respostas 409 e 413 na especificação, listagens completas e fuso horário no cliente, atualização de dependências |
 
 ## Licença
 
